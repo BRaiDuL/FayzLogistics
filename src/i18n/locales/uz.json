@@ -1,0 +1,507 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "products": "Mahsulotlar",
+    "contact": "Aloqa",
+    "logo": "Fayz Logistics",
+    "countries": "Davlatlar"
+  },
+  "hero": {
+    "title": "Xalqaro",
+    "subtitle": "Kargo Tashish",
+    "description": "Turkiya, Rossiya va Xitoydan ishonchli yuk tashish",
+    "calculateCost": "Narxni hisoblash",
+    "ourServices": "Bizning xizmatlar",
+    "online247": "Onlayn 9/6",
+    "freeConsultation": "Bepul maslahat"
+  },
+  "countries": {
+    "title": "Hamkor davlatlar",
+    "description": "Yetakchi logistika kompaniyalari bilan ishlaymiz",
+    "turkey": {
+      "name": "Turkiya",
+      "description": "Tekstil, oziq-ovqat va uy-ro'zg'or buyumlarini tez yetkazib berish",
+      "deliveryTime": "3-7 kun",
+      "specialties": ["Tekstil", "Mahsulotlar", "Mebel"]
+    },
+    "russia": {
+      "name": "Rossiya",
+      "description": "Sanoat tovarlari va uskunalar uchun ishonchli logistika",
+      "deliveryTime": "3-7 kun",
+      "specialties": ["Uskunalar", "Xom ashyo", "Texnika"]
+    },
+    "china": {
+      "name": "Xitoy",
+      "description": "Elektronika va iste'mol tovarlarini tejamkor yetkazib berish",
+      "deliveryTime": "3-7 kun",
+      "specialties": ["Elektronika", "O'yinchoqlar", "Kiyim"]
+    },
+    "learnMore": "Batafsil"
+  },
+  "countriesInfo": {
+    "title": "Davlatlar haqida ma'lumot",
+    "description": "Har bir davlatga yetkazib berish haqida batafsil ma'lumot",
+    "cargoPrice": "Kargo narxi",
+    "deliveryMethod": "Yetkazib berish usuli",
+    "minWeight": "Min. og'irlik",
+    "maxWeight": "Maks. og'irlik",
+    "pricePerKg": "Kg uchun narx",
+    "totalOrders": "Jami buyurtmalar",
+    "activeOrders": "Faol buyurtmalar",
+    "completedOrders": "Tugallangan buyurtmalar",
+    "deliveryTime": "Yetkazib berish vaqti",
+    "rating": "Reyting",
+    "days": "kun",
+    "kg": "kg"
+  },
+  "process": {
+    "title": "Qanday ishlaymiz",
+    "description": "Oddiy va tushunarli yetkazib berish jarayoni",
+    "steps": {
+      "application": {
+        "title": "Ariza",
+        "description": "Sayt orqali ariza qoldiring yoki biz bilan qulay usulda bog'laning"
+      },
+      "calculation": {
+        "title": "Hisoblash",
+        "description": "Yetkazib berish narxini hisoblaymiz va batafsil smeta taqdim etamiz"
+      },
+      "pickup": {
+        "title": "Yukni olish",
+        "description": "Yukingizni yetkazuvchidan olib, jo'natishga tayyorlaymiz"
+      },
+      "delivery": {
+        "title": "Yetkazib berish",
+        "description": "Yukni butun yo'l davomida qabul qiluvchigacha kuzatib boramiz"
+      }
+    }
+  },
+  "services": {
+    "title": "Bizning xizmatlar",
+    "description": "Biznesingiz uchun professional logistika",
+    "turkey": {
+      "title": "Turkiyadan kargo",
+      "description": "Turkiyadan tovarlarni to'liq qo'llab-quvvatlash bilan tez va ishonchli yetkazib berish",
+      "features": ["3-7 kun muddat", "To'liq sug'urta", "Bojxona rasmiylashtiruvi"],
+      "extra": "2-3 qoshimca kun"
+    },
+    "russia": {
+      "title": "Rossiyadan kargo",
+      "description": "Rossiyadan yuklarni yetkazib berish uchun professional logistika",
+      "features": ["3-7 kun muddat", "Sifat nazorati", "Eshikdan eshikgacha yetkazib berish"],
+      "extra": "2-3 qoshimca kun"
+    },
+    "china": {
+      "title": "Xitoydan kargo",
+      "description": "Xitoydan tovarlarni sifat kafolati bilan tejamkor yetkazib berish",
+      "features": ["3-7 kun muddat", "Past tariflar", "Yuklarni birlashtirish"],
+      "extra": "2-3 qoshimca kun"
+    },
+    "learnMore": "Batafsil"
+  },
+  "team": {
+    "title": "Bizning jamoa",
+    "description": "Logistikada ko'p yillik tajribaga ega mutaxassislar",
+    "members": {
+      "alexey": {
+        "name": "Aleksey Petrov",
+        "position": "Bosh direktor",
+        "experience": "Logistikada 15 yil",
+        "specialization": "Xalqaro tashish",
+        "languages": ["Rus", "Ingliz", "Turk"]
+      },
+      "maria": {
+        "name": "Mariya Ivanova",
+        "position": "Turkiya bo'yicha menejer",
+        "experience": "8 yil tajriba",
+        "specialization": "Tekstil va mahsulotlar",
+        "languages": ["Rus", "Turk"]
+      },
+      "dmitry": {
+        "name": "Dmitriy Sidorov",
+        "position": "Xitoy bo'yicha menejer",
+        "experience": "10 yil tajriba",
+        "specialization": "Elektronika va tovarlar",
+        "languages": ["Rus", "Xitoy", "Ingliz"]
+      },
+      "anna": {
+        "name": "Anna Kozlova",
+        "position": "Rossiya bo'yicha menejer",
+        "experience": "6 yil tajriba",
+        "specialization": "Sanoat yuklari",
+        "languages": ["Rus", "Ingliz"]
+      }
+    },
+    "experience": "Tajriba:",
+    "specialization": "Mutaxassislik:",
+    "languages": "Tillar:",
+    "contact": "Bog'lanish"
+  },
+  "stats": {
+    "clients": "Mamnun mijozlar",
+    "experience": "Yillik tajriba",
+    "deliveries": "Yetkazilgan yuklar",
+    "countries": "Hamkor davlatlar"
+  },
+  "testimonials": {
+    "title": "Mijozlar fikrlari",
+    "description": "Hamkorlarimiz biz haqimizda nima deyishadi",
+    "reviews": {
+      "alexey": {
+        "name": "Aleksandr Petrov",
+        "role": "Tadbirkor",
+        "company": "TechnoTrade",
+        "text": "Ajoyib xizmat! Turkiyadan tovarlarni aniq vaqtida yetkazib berishdi. Xizmat sifatidan juda mamnunman."
+      },
+      "maria": {
+        "name": "Mariya Ivanova",
+        "role": "Internet do'kon",
+        "company": "StyleShop",
+        "text": "2 yildan beri ishlaymiz. Hech qanday muammo yo'q, har doim professional yondashuv va halol narxlar."
+      },
+      "dmitry": {
+        "name": "Dmitriy Sidorov",
+        "role": "Ulgurji sotuvchi",
+        "company": "MegaOpt",
+        "text": "Xitoydan yetkazib berish uchun eng yaxshi kompaniya. Tez, ishonchli va to'liq yuk nazorati bilan."
+      }
+    }
+  },
+  "cta": {
+    "title": "Boshlashga tayyormisiz?",
+    "description": "Shaxsiy taklif olish uchun biz bilan bog'laning",
+    "getConsultation": "Maslahat olish",
+    "calculateCost": "Narxni hisoblash",
+    "phone": "Telefon",
+    "email": "Telegram",
+    "workingHours": "Ish vaqti",
+    "workingTime": "9/6 dam olish kunlarisiz"
+  },
+  "contact": {
+    "title": "Biz bilan bog'laning",
+    "description": "Barcha savollaringizga javob berishga va kargo yetkazib berishni tashkil qilishga tayyormiz",
+    "methods": {
+      "title": "Aloqa usullari",
+      "description": "O'zingiz uchun qulay aloqa usulini tanlang",
+      "telegram": {
+        "title": "Telegram",
+        "description": "Messenjerda tez aloqa"
+      },
+      "instagram": {
+        "title": "Instagram",
+        "description": "Loyihalarimiz rasmlari va yangiliklar"
+      },
+      "phone": {
+        "title": "Telefon",
+        "description": "9:00 dan 18:00 gacha qo'ng'iroqlar"
+      }
+    },
+    "connect": "Bog'lanish"
+  },
+  "productss": {
+    "title": "Yetkazib berish tovarlari",
+    "description": "Yetkazib berish mumkin bo'lmagan tovarlar haqida batafsil ma'lumot",
+    "prohibited": {
+      "title": "Taqiqlangan tovarlar",
+      "description": "Xavfsizlik va qonuniy cheklovlar tufayli yetkazib bera olmaydigan tovarlar",
+      "items": {
+        "magnetic": {
+          "title": "Magnit mahsulotlar",
+          "description": "Magnit komponentlari bo'lgan telefonlar va boshqa qurilmalar",
+          "reasons": ["Boshqa yuklarga ta'sir", "Xavfsizlik muammolari", "Bojxona cheklovlari"],
+          "severity": "Yuqori xavf"
+        },
+        "powder": {
+          "title": "Kukun mahsulotlar",
+          "description": "Kukun yoki mayda zarrachalar ko'rinishidagi har qanday tovarlar",
+          "reasons": ["Sochilish xavfi", "Identifikatsiya muammolari", "Sanitariya talablari"],
+          "severity": "O'rta xavf"
+        },
+        "liquids": {
+          "title": "Suyuq mahsulotlar",
+          "description": "Kosmetika va kimyoviy moddalarni o'z ichiga olgan barcha suyuqliklar",
+          "reasons": ["Oqish xavfi", "Tashish cheklovlari", "Xavfsizlik qoidalari"],
+          "severity": "Yuqori xavf"
+        },
+        "batteries": {
+          "title": "Batareyalar va Power Bank",
+          "description": "Litiy batareyalar, tashqi akkumulyatorlar va shunga o'xshash qurilmalar",
+          "reasons": ["Yong'in xavfi", "Aviatsiya cheklovlari", "Maxsus ishlov berish talab qilinadi"],
+          "severity": "Kritik"
+        },
+        "fragile": {
+          "title": "Mo'rt shisha buyumlar",
+          "description": "Shisha buyumlar, oynalar, keramika buyumlari",
+          "reasons": ["Yuqori shikastlanish xavfi", "Maxsus qadoqlash talab qilinadi", "Sug'urta cheklovlari"],
+          "severity": "O'rta xavf"
+        },
+        "perishable": {
+          "title": "Tez buziladigan mahsulotlar",
+          "description": "Yangi mahsulotlar, sut mahsulotlari, go'sht mahsulotlari",
+          "reasons": ["Buzilish xavfi", "Harorat nazorati kerak", "Sanitariya me'yorlari"],
+          "severity": "Yuqori xavf"
+        }
+      }
+    },
+    "allowed": {
+      "title": "Ruxsat etilgan tovarlar",
+      "description": "Tez va xavfsiz yetkazib berishdan mamnun bo'ladigan tovarlar",
+      "items": {
+        "textiles": {
+          "title": "Tekstil va kiyim",
+          "description": "Kiyim, matolar, choyshablar va tekstil buyumlari",
+          "benefits": ["Oson yetkazib berish", "Minimal cheklovlar", "Tez ishlov berish"],
+          "deliveryTime": "7-10 kun"
+        },
+        "electronics": {
+          "title": "Elektronika (batareyasiz)",
+          "description": "Kompyuterlar, aksessuarlar, kabellar, elektron komponentlar",
+          "benefits": ["Xavfsiz qadoqlash", "Sug'urta mavjud", "Tez ishlov berish"],
+          "deliveryTime": "10-15 kun"
+        },
+        "books": {
+          "title": "Kitoblar va hujjatlar",
+          "description": "Kitoblar, jurnallar, bosma materiallar, hujjatlar",
+          "benefits": ["Cheklovlarsiz", "Tejamkor yetkazib berish", "Xavfsiz ishlov berish"],
+          "deliveryTime": "5-7 kun"
+        },
+        "toys": {
+          "title": "O'yinchoqlar va o'yinlar",
+          "description": "Bolalar o'yinchoqlari, stol o'yinlari, ta'lim materiallari",
+          "benefits": ["Bolalar uchun xavfsiz qadoqlash", "Sifat nazorati", "Tez yetkazib berish"],
+          "deliveryTime": "7-10 kun"
+        },
+        "accessories": {
+          "title": "Aksessuarlar va zargarlik buyumlari",
+          "description": "Moda aksessuarlari, zargarlik buyumlari, soatlar (elektron bo'lmagan)",
+          "benefits": ["Ishonchli qadoqlash", "Sug'urta mavjud", "Ehtiyotkor ishlov berish"],
+          "deliveryTime": "7-10 kun"
+        },
+        "household": {
+          "title": "Uy-ro'zg'or buyumlari",
+          "description": "Oshxona anjomlar, uy bezaklari, mo'rt bo'lmagan maishiy tovarlar",
+          "benefits": ["Ishonchli yetkazib berish", "Yaxshi qadoqlash", "Oqilona narxlar"],
+          "deliveryTime": "10-15 kun"
+        }
+      }
+    }
+  },
+  "auth": {
+    "adminPanel": "Admin Paneli",
+    "loginDescription": "Administrator paneliga kirish uchun ma'lumotlaringizni kiriting",
+    "username": "Foydalanuvchi nomi",
+    "password": "Parol",
+    "usernamePlaceholder": "Foydalanuvchi nomini kiriting",
+    "passwordPlaceholder": "Parolni kiriting",
+    "login": "Kirish",
+    "loggingIn": "Tizimga kirish...",
+    "loading": "Yuklanmoqda...",
+    "logout": "Chiqish",
+    "welcome": "Xush kelibsiz",
+    "secureLogin": "Sessiya boshqaruvi bilan xavfsiz kirish",
+    "showTestData": "Test ma'lumotlarini ko'rsatish",
+    "hideTestData": "Test ma'lumotlarini yashirish",
+    "fillTestData": "Formani to'ldirish",
+    "invalidCredentials": "Noto'g'ri foydalanuvchi nomi yoki parol",
+    "sessionExpired": "Sessiya tugadi, iltimos qaytadan kiring"
+  },
+  "admin": {
+    "dashboard": "Administrator Paneli",
+    "welcome": "Xush kelibsiz",
+    "managementSystem": "Kargo operatsiyalari uchun keng qamrovli boshqaruv tizimi",
+    "tabs": {
+      "pricing": "Narxlar va Yetkazib berish",
+      "statistics": "Davlatlar Statistikasi",
+      "orders": "Buyurtmalarni Boshqarish",
+      "analytics": "Analitika",
+      "clients": "Mijozlarni Boshqarish",
+      "settings": "Tizim Sozlamalari"
+    },
+    "saveChanges": "Barcha O'zgarishlarni Saqlash",
+    "addDeliveryType": "Yetkazib Berish Turini Qo'shish",
+    "removeDeliveryType": "O'chirish",
+    "newOrder": "Yangi Buyurtma",
+    "addClient": "Mijoz Qo'shish"
+  },
+  "severity": {
+    "critical": "Kritik",
+    "highRisk": "Yuqori xavf",
+    "mediumRisk": "O'rta xavf",
+    "prohibited": "Taqiqlangan"
+  },
+   "navv": {
+    "logo": "KARGO"
+  },
+  "products": {
+    "title": "Yetkazib berish mahsulotlari",
+    "description": "Xalqaro miqyosda qaysi tovarlarni yetkazib bera olmasligimiz haqida bilib oling",
+    "prohibited": {
+      "title": "Taqiqlangan tovarlar"
+    },
+    "allowed": {
+      "title": "Ruxsat etilgan tovarlar"
+    },
+    "items": {
+      "prohibited": {
+        "powderProducts": {
+          "title": "Kukun mahsulotlari",
+          "description": "Kukun yoki mayda zarrachalar ko'rinishidagi har qanday tovarlar",
+          "reasons": [
+            "To'kilish xavfi",
+            "Identifikatsiya muammolari",
+            "Sanitariya talablari"
+          ],
+          "severity": "O'rta xavf"
+        },
+        "food": {
+          "title": "Oziq-ovqat mahsulotlari",
+          "description": "Oziq-ovqat, ichimliklar va tez buziladigan tovarlar",
+          "reasons": [
+            "Yaroqlilik muddati",
+            "Sanitariya nazorati",
+            "Harorat rejimi"
+          ],
+          "severity": "Yuqori xavf"
+        },
+        "medical": {
+          "title": "Tibbiy tovarlar",
+          "description": "Dorilar, linzalar va tibbiy asboblar",
+          "reasons": [
+            "Litsenziya",
+            "Maxsus saqlash",
+            "Sertifikatlashtirish"
+          ],
+          "severity": "Kritik"
+        },
+        "precious": {
+          "title": "Oltin va kumush",
+          "description": "Qimmatbaho metallar va ulardan tayyorlangan buyumlar",
+          "reasons": [
+            "Bojxona deklaratsiyasi",
+            "Maxsus ruxsatlar",
+            "Yuqori narx"
+          ],
+          "severity": "Kritik"
+        },
+        "animals": {
+          "title": "Hayvonlar",
+          "description": "Har qanday turdagi hayvonlar va tirik organizmlar",
+          "reasons": [
+            "Veterinariya talablari",
+            "Maxsus sharoitlar",
+            "Karantin"
+          ],
+          "severity": "Taqiqlangan"
+        },
+        "mobileDevices": {
+          "title": "Mobil qurilmalar",
+          "description": "O'rnatilgan SIM-karta uyasi bo'lgan barcha mobil qurilmalar",
+          "reasons": [
+            "Oqish xavfi",
+            "Aviatsiya cheklovlari",
+            "Maxsus qadoqlash"
+          ],
+          "severity": "Yuqori xavf"
+        },
+        "mobileAccessories": {
+          "title": "Mobil gadjetlar va aksessuarlar",
+          "description": "Tashqi qismlarni o'zgartirish uchun barcha aksessuarlar",
+          "reasons": [
+            "Oqish xavfi",
+            "Aviatsiya cheklovlari",
+            "Maxsus qadoqlash"
+          ],
+          "severity": "O'rta xavf"
+        },
+        "coldWeapons": {
+          "title": "Barcha turdagi sovuq qurollar",
+          "description": "Juda xavfli jarohatlar keltirib chiqaradigan buyumlar",
+          "reasons": [
+            "Oqish xavfi",
+            "Aviatsiya cheklovlari",
+            "Maxsus qadoqlash"
+          ],
+          "severity": "Yuqori xavf"
+        },
+        "military": {
+          "title": "Harbiy buyumlar",
+          "description": "O'qotar qurollar va harbiy forma",
+          "reasons": [
+            "Oqish xavfi",
+            "Aviatsiya cheklovlari",
+            "Maxsus qadoqlash"
+          ],
+          "severity": "Yuqori xavf"
+        }
+      },
+      "allowed": {
+        "textiles": {
+          "title": "Tekstil va kiyim",
+          "description": "Kiyim, matolar, choyshablar va tekstil buyumlari",
+          "benefits": [
+            "Oson yetkazib berish",
+            "Minimal cheklovlar",
+            "Tez ishlov berish"
+          ],
+          "deliveryTime": "7-10 kun"
+        },
+        "furniture": {
+          "title": "Mebel va dekor",
+          "description": "Mebel, ichki buyumlar va dekorativ elementlar",
+          "benefits": [
+            "Ishonchli qadoqlash",
+            "Sug'urta",
+            "Joyida yig'ish"
+          ],
+          "deliveryTime": "10-15 kun"
+        },
+        "shoes": {
+          "title": "Poyabzal va aksessuarlar",
+          "description": "Poyabzal, sumkalar, kamarlar va moda aksessuarlari",
+          "benefits": [
+            "Shaklni saqlash",
+            "Tez yetkazib berish",
+            "Sifat tekshiruvi"
+          ],
+          "deliveryTime": "5-8 kun"
+        },
+        "toys": {
+          "title": "O'yinchoqlar va bolalar tovarlari",
+          "description": "Bolalar o'yinchoqlari, rivojlantiruvchi tovarlar va bolalar kiyimi",
+          "benefits": [
+            "Xavfsizlik tekshiruvi",
+            "Tez yetkazib berish",
+            "Sovg'a qadoqlash"
+          ],
+          "deliveryTime": "7-12 kun"
+        },
+        "sports": {
+          "title": "Sport tovarlari",
+          "description": "Sport kiyimi, asboblar va fitnes uskunalari",
+          "benefits": [
+            "Maxsus qadoqlash",
+            "Sug'urta",
+            "Yaxlitlik tekshiruvi"
+          ],
+          "deliveryTime": "8-14 kun"
+        },
+        "stationery": {
+          "title": "Kantselyariya tovarlari",
+          "description": "Ofis jihozlari, qog'oz va yozuv tovarlari",
+          "benefits": [
+            "Tejamkor yetkazib berish",
+            "Konsolidatsiya",
+            "Tez ishlov berish"
+          ],
+          "deliveryTime": "6-10 kun"
+        }
+      }
+    }
+  },
+  "language": {
+    "switch": "Til",
+    "en": "English",
+    "ru": "Русский",
+    "uz": "O'zbek"
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "contact": "Contact",
+    "logo": "Fayz Logistics",
+    "countries": "Countries"
+  },
+  "hero": {
+    "title": "International",
+    "subtitle": "Cargo Transportation",
+    "description": "Reliable cargo delivery from Turkey, Russia and China",
+    "calculateCost": "Calculate Cost",
+    "ourServices": "Our Services",
+    "online247": "Online 9/6",
+    "freeConsultation": "Free Consultation"
+  },
+  "countries": {
+    "title": "Partner Countries",
+    "description": "Working with leading logistics companies",
+    "turkey": {
+      "name": "Turkey",
+      "description": "Fast delivery of textiles, food products and household goods",
+      "deliveryTime": "3-7 days",
+      "specialties": ["Textiles", "Products", "Furniture"]
+    },
+    "russia": {
+      "name": "Russia",
+      "description": "Reliable logistics for industrial goods and equipment",
+      "deliveryTime": "3-7 days",
+      "specialties": ["Equipment", "Raw Materials", "Technology"]
+    },
+    "china": {
+      "name": "China",
+      "description": "Economical delivery of electronics and consumer goods",
+      "deliveryTime": "3-7 days",
+      "specialties": ["Electronics", "Toys", "Clothing"]
+    },
+    "learnMore": "Learn More"
+  },
+  "countriesInfo": {
+    "title": "Countries Information",
+    "description": "Detailed information about delivery to each country",
+    "cargoPrice": "Cargo Price",
+    "deliveryMethod": "Delivery Method",
+    "minWeight": "Min Weight",
+    "maxWeight": "Max Weight",
+    "pricePerKg": "Price per KG",
+    "totalOrders": "Total Orders",
+    "activeOrders": "Active Orders",
+    "completedOrders": "Completed Orders",
+    "deliveryTime": "Delivery Time",
+    "rating": "Rating",
+    "days": "days",
+    "kg": "kg"
+  },
+  "process": {
+    "title": "How We Work",
+    "description": "Simple and clear delivery process",
+    "steps": {
+      "application": {
+        "title": "Application",
+        "description": "Submit an application through the website or contact us in any convenient way"
+      },
+      "calculation": {
+        "title": "Calculation",
+        "description": "We calculate the delivery cost and provide a detailed estimate"
+      },
+      "pickup": {
+        "title": "Cargo Pickup",
+        "description": "We pick up your cargo from the supplier and prepare it for shipment"
+      },
+      "delivery": {
+        "title": "Delivery",
+        "description": "We track the cargo throughout the entire route to the recipient"
+      }
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "description": "Professional logistics for your business",
+    "turkey": {
+      "title": "Cargo from Turkey",
+      "description": "Fast and reliable delivery of goods from Turkey with full support",
+      "features": ["3-7 days delivery", "Full insurance", "Customs clearance"],
+      "extra": "2-3 extra days"
+
+    },
+    "russia": {
+      "title": "Cargo from Russia",
+      "description": "Professional logistics for cargo delivery from Russia",
+      "features": ["3-7 days delivery", "Quality control", "Door-to-door delivery"],
+      "extra": "2-3 extra days"
+    },
+    "china": {
+      "title": "Cargo from China",
+      "description": "Economical delivery of goods from China with quality guarantee",
+      "features": ["3-7 days delivery", "Low rates", "Cargo consolidation"],
+      "extra": "2-3 extra days"
+    },
+    "learnMore": "Learn More"
+  },
+  "team": {
+    "title": "Our Team",
+    "description": "Professionals with years of experience in logistics",
+    "members": {
+      "alexey": {
+        "name": "Alexey Petrov",
+        "position": "General Director",
+        "experience": "15 years in logistics",
+        "specialization": "International transportation",
+        "languages": ["Russian", "English", "Turkish"]
+      },
+      "maria": {
+        "name": "Maria Ivanova",
+        "position": "Turkey Manager",
+        "experience": "8 years experience",
+        "specialization": "Textiles and products",
+        "languages": ["Russian", "Turkish"]
+      },
+      "dmitry": {
+        "name": "Dmitry Sidorov",
+        "position": "China Manager",
+        "experience": "10 years experience",
+        "specialization": "Electronics and goods",
+        "languages": ["Russian", "Chinese", "English"]
+      },
+      "anna": {
+        "name": "Anna Kozlova",
+        "position": "Russia Manager",
+        "experience": "6 years experience",
+        "specialization": "Industrial cargo",
+        "languages": ["Russian", "English"]
+      }
+    },
+    "experience": "Experience:",
+    "specialization": "Specialization:",
+    "languages": "Languages:",
+    "contact": "Contact"
+  },
+  "stats": {
+    "clients": "Satisfied Clients",
+    "experience": "Years of Experience",
+    "deliveries": "Delivered Cargo",
+    "countries": "Partner Countries"
+  },
+  "testimonials": {
+    "title": "Client Reviews",
+    "description": "What our partners say about us",
+    "reviews": {
+      "alexey": {
+        "name": "Alexander Petrov",
+        "role": "Entrepreneur",
+        "company": "TechnoTrade",
+        "text": "Excellent service! Delivered goods from Turkey exactly on time. Very satisfied with the quality of services."
+      },
+      "maria": {
+        "name": "Maria Ivanova",
+        "role": "Online Store",
+        "company": "StyleShop",
+        "text": "We've been working for 2 years. No problems, always professional approach and honest prices."
+      },
+      "dmitry": {
+        "name": "Dmitry Sidorov",
+        "role": "Wholesaler",
+        "company": "MegaOpt",
+        "text": "The best company for delivery from China. Fast, reliable and with full cargo control."
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to Start?",
+    "description": "Contact us to get a personalized offer",
+    "getConsultation": "Get Consultation",
+    "calculateCost": "Calculate Cost",
+    "phone": "Phone",
+    "email": "Telegram",
+    "workingHours": "Working Hours",
+    "workingTime": "9/6 without weekends"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "We are ready to answer all your questions and help organize cargo delivery",
+    "methods": {
+      "title": "Contact Methods",
+      "description": "Choose a convenient way to contact us",
+      "telegram": {
+        "title": "Telegram",
+        "description": "Quick communication in messenger"
+      },
+      "instagram": {
+        "title": "Instagram",
+        "description": "Photos of our projects and news"
+      },
+      "phone": {
+        "title": "Phone",
+        "description": "Calls from 9:00 to 18:00"
+      }
+    },
+    "connect": "Connect"
+  },
+  "productss": {
+    "title": "Delivery Products",
+    "description": "Detailed information about products that cannot be delivered",
+    "prohibited": {
+      "title": "Prohibited Products",
+      "description": "Products we cannot deliver due to safety and legal restrictions",
+      "items": {
+        "magnetic": {
+          "title": "Magnetic Products",
+          "description": "Phones and other devices with magnetic components",
+          "reasons": ["Impact on other cargo", "Safety issues", "Customs restrictions"],
+          "severity": "High Risk"
+        },
+        "powder": {
+          "title": "Powder Products",
+          "description": "Any goods in powder or small particle form",
+          "reasons": ["Spilling risk", "Identification problems", "Sanitary requirements"],
+          "severity": "Medium Risk"
+        },
+        "liquids": {
+          "title": "Liquid Products",
+          "description": "All types of liquids including cosmetics and chemicals",
+          "reasons": ["Leakage risk", "Transportation restrictions", "Safety regulations"],
+          "severity": "High Risk"
+        },
+        "batteries": {
+          "title": "Batteries and Power Banks",
+          "description": "Lithium batteries, power banks and similar devices",
+          "reasons": ["Fire hazard", "Aviation restrictions", "Special handling required"],
+          "severity": "Critical"
+        },
+        "fragile": {
+          "title": "Fragile Glass Items",
+          "description": "Glass products, mirrors, ceramic items",
+          "reasons": ["High breakage risk", "Special packaging required", "Insurance limitations"],
+          "severity": "Medium Risk"
+        },
+        "perishable": {
+          "title": "Perishable Food",
+          "description": "Fresh food, dairy products, meat products",
+          "reasons": ["Spoilage risk", "Temperature control needed", "Health regulations"],
+          "severity": "High Risk"
+        }
+      }
+    },
+    "allowed": {
+      "title": "Allowed Products",
+      "description": "Products we are happy to deliver quickly and safely",
+      "items": {
+        "textiles": {
+          "title": "Textiles and Clothing",
+          "description": "Clothing, fabrics, bedding and textile products",
+          "benefits": ["Easy delivery", "Minimal restrictions", "Quick processing"],
+          "deliveryTime": "7-10 days"
+        },
+        "electronics": {
+          "title": "Electronics (without batteries)",
+          "description": "Computers, accessories, cables, electronic components",
+          "benefits": ["Safe packaging", "Insurance available", "Fast processing"],
+          "deliveryTime": "10-15 days"
+        },
+        "books": {
+          "title": "Books and Documents",
+          "description": "Books, magazines, printed materials, documents",
+          "benefits": ["No restrictions", "Economical delivery", "Safe handling"],
+          "deliveryTime": "5-7 days"
+        },
+        "toys": {
+          "title": "Toys and Games",
+          "description": "Children's toys, board games, educational materials",
+          "benefits": ["Child-safe packaging", "Quality control", "Fast delivery"],
+          "deliveryTime": "7-10 days"
+        },
+        "accessories": {
+          "title": "Accessories and Jewelry",
+          "description": "Fashion accessories, jewelry, watches (non-electronic)",
+          "benefits": ["Secure packaging", "Insurance available", "Careful handling"],
+          "deliveryTime": "7-10 days"
+        },
+        "household": {
+          "title": "Household Items",
+          "description": "Kitchen utensils, home decor, non-fragile household goods",
+          "benefits": ["Reliable delivery", "Good packaging", "Reasonable prices"],
+          "deliveryTime": "10-15 days"
+        }
+      }
+    }
+  },
+  "auth": {
+    "adminPanel": "Admin Panel",
+    "loginDescription": "Enter your credentials to access the admin dashboard",
+    "username": "Username",
+    "password": "Password",
+    "usernamePlaceholder": "Enter your username",
+    "passwordPlaceholder": "Enter your password",
+    "login": "Login",
+    "loggingIn": "Logging in...",
+    "loading": "Loading...",
+    "logout": "Logout",
+    "welcome": "Welcome",
+    "secureLogin": "Secure login with session management",
+    "showTestData": "Show test credentials",
+    "hideTestData": "Hide test credentials",
+    "fillTestData": "Fill form",
+    "invalidCredentials": "Invalid username or password",
+    "sessionExpired": "Session expired, please login again"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "welcome": "Welcome",
+    "managementSystem": "Comprehensive management system for cargo operations",
+    "tabs": {
+      "pricing": "Pricing & Delivery",
+      "statistics": "Country Statistics",
+      "orders": "Orders Management",
+      "analytics": "Analytics",
+      "clients": "Client Management",
+      "settings": "System Settings"
+    },
+    "saveChanges": "Save All Changes",
+    "addDeliveryType": "Add Delivery Type",
+    "removeDeliveryType": "Remove",
+    "newOrder": "New Order",
+    "addClient": "Add Client"
+  },
+  "severity": {
+    "critical": "Critical",
+    "highRisk": "High Risk",
+    "mediumRisk": "Medium Risk",
+    "prohibited": "Prohibited"
+  },
+   "navv": {
+    "logo": "CARGO"
+  },
+  "products": {
+    "title": "Shipping Products",
+    "description": "Learn about what items we cannot ship internationally",
+    "prohibited": {
+      "title": "Prohibited Items"
+    },
+    "allowed": {
+      "title": "Allowed Items"
+    },
+    "items": {
+      "prohibited": {
+        "powderProducts": {
+          "title": "Powder Products",
+          "description": "Any goods in powder or fine particle form",
+          "reasons": [
+            "Risk of spillage",
+            "Identification problems", 
+            "Sanitary requirements"
+          ],
+          "severity": "Medium risk"
+        },
+        "food": {
+          "title": "Food Products",
+          "description": "Food, beverages and perishable goods",
+          "reasons": [
+            "Expiration date",
+            "Sanitary control",
+            "Temperature requirements"
+          ],
+          "severity": "High risk"
+        },
+        "medical": {
+          "title": "Medical Products",
+          "description": "Medicines, lenses and medical equipment",
+          "reasons": [
+            "Licensing",
+            "Special storage",
+            "Certification"
+          ],
+          "severity": "Critical"
+        },
+        "precious": {
+          "title": "Gold and Silver",
+          "description": "Precious metals and products made from them",
+          "reasons": [
+            "Customs declaration",
+            "Special permits",
+            "High value"
+          ],
+          "severity": "Critical"
+        },
+        "animals": {
+          "title": "Animals",
+          "description": "Any types of animals and living organisms",
+          "reasons": [
+            "Veterinary requirements",
+            "Special conditions",
+            "Quarantine"
+          ],
+          "severity": "Prohibited"
+        },
+        "mobileDevices": {
+          "title": "Mobile Devices",
+          "description": "All mobile devices with built-in SIM slot",
+          "reasons": [
+            "Risk of leakage",
+            "Aviation restrictions",
+            "Special packaging"
+          ],
+          "severity": "High risk"
+        },
+        "mobileAccessories": {
+          "title": "Mobile Gadgets and Accessories",
+          "description": "All accessories for changing external components",
+          "reasons": [
+            "Risk of leakage",
+            "Aviation restrictions",
+            "Special packaging"
+          ],
+          "severity": "Medium risk"
+        },
+        "coldWeapons": {
+          "title": "All Types of Cold Weapons",
+          "description": "Items leading to extremely dangerous injuries",
+          "reasons": [
+            "Risk of leakage",
+            "Aviation restrictions",
+            "Special packaging"
+          ],
+          "severity": "High risk"
+        },
+        "military": {
+          "title": "Military Equipment",
+          "description": "Firearms and military uniforms",
+          "reasons": [
+            "Risk of leakage",
+            "Aviation restrictions",
+            "Special packaging"
+          ],
+          "severity": "High risk"
+        }
+      },
+      "allowed": {
+        "textiles": {
+          "title": "Textiles and Clothing",
+          "description": "Clothing, fabrics, bed linen and textile products",
+          "benefits": [
+            "Easy delivery",
+            "Minimal restrictions",
+            "Fast processing"
+          ],
+          "deliveryTime": "7-10 days"
+        },
+        "furniture": {
+          "title": "Furniture and Decor",
+          "description": "Furniture, interior items and decorative elements",
+          "benefits": [
+            "Reliable packaging",
+            "Insurance",
+            "On-site assembly"
+          ],
+          "deliveryTime": "10-15 days"
+        },
+        "shoes": {
+          "title": "Shoes and Accessories",
+          "description": "Shoes, bags, belts and fashion accessories",
+          "benefits": [
+            "Shape preservation",
+            "Fast delivery",
+            "Quality check"
+          ],
+          "deliveryTime": "5-8 days"
+        },
+        "toys": {
+          "title": "Toys and Children's Products",
+          "description": "Children's toys, educational products and children's clothing",
+          "benefits": [
+            "Safety check",
+            "Fast delivery",
+            "Gift wrapping"
+          ],
+          "deliveryTime": "7-12 days"
+        },
+        "sports": {
+          "title": "Sports Products",
+          "description": "Sports clothing, equipment and fitness equipment",
+          "benefits": [
+            "Special packaging",
+            "Insurance",
+            "Integrity check"
+          ],
+          "deliveryTime": "8-14 days"
+        },
+        "stationery": {
+          "title": "Stationery",
+          "description": "Office supplies, paper and writing products",
+          "benefits": [
+            "Economical delivery",
+            "Consolidation",
+            "Fast processing"
+          ],
+          "deliveryTime": "6-10 days"
+        }
+      }
+    }
+  },
+  "language": {
+    "switch": "Language",
+    "en": "English",
+    "ru": "Русский", 
+    "uz": "O'zbek"
+  }
+  
+}
+
